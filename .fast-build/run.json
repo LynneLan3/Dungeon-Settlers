@@ -17,10 +17,10 @@
   "mode": "preview",
   "assetCount": 5,
   "writerPages": 6,
-  "head": "b614646cd26382e4d593e74970c2309acae9d880",
+  "head": "d0bdd249f5ebcbd7ab4e5055db5ce213ebe4f0f3",
   "githubUrl": "https://github.com/LynneLan3/Dungeon-Settlers",
-  "deploymentUrl": "https://dungeon-settlers-eight.vercel.app",
-  "finishedAt": "2026-08-28T10:09:17.492Z",
-  "durationSeconds": 86.9,
+  "deploymentUrl": "https://dungeon-settlers-pkp5obbl3-lynnelan3s-projects.vercel.app",
+  "finishedAt": "2026-08-28T10:42:13.325Z",
+  "durationSeconds": 60.9,
   "status": "READY_FOR_PRODUCTION_REVIEW"
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "templateVersion": "2.0.0",
   "generatorVersion": "1.0.0",
-  "specHash": "8a11fb1a464e7de0b8bb0bc130821c3335141ed0d04e9a6825aa2fb14f73af59",
+  "specHash": "f17ce14efd742db59fd17001065b25513025ea5c83183948e064cbbd2ba751b4",
   "siteId": "dungeon-settlers",
   "createdFromSpec": "site-spec.yaml",
   "managedFiles": [
@@ -33,7 +33,7 @@
     },
     {
       "path": "src/assets/hero/main.jpg",
-      "sha256": "9af82957f3583e8a0ec34fc9ee147635de58c7a7f52ebb526d5c6821c5f3738f",
+      "sha256": "cc708931c9e766e3ba6ae15f02d8fbe0b73894d7da0e7d9048dce62405578b21",
       "kind": "asset"
     },
     {
@@ -43,32 +43,32 @@
     },
     {
       "path": "src/config/site.generated.ts",
-      "sha256": "0d6b13c235375933ee485c78ab3a63d58529d575434779c55c2c4773901ce510",
+      "sha256": "32445c3b62355dcc835a74759655e6c8eb80a61fac028cb3d9977906a1899292",
       "kind": "config"
     },
     {
       "path": "src/content/docs/guides/clay.md",
-      "sha256": "0c3c4d59e71bf1b61740efea12f293548909230bfbbab266ec8645ae7022eb09",
+      "sha256": "723a115d503f6d81e7d11f0bbb490d562b5fdaaeb8b9e04afb7899f2f1f65a2d",
       "kind": "page"
     },
     {
       "path": "src/content/docs/guides/dungeon-floor-management.md",
-      "sha256": "3da1b277d4fbd63f3f597a6cf1414f1cdae019c1ba36c1dd0347876db524e69c",
+      "sha256": "ab37b2b5998428022a2a070818f51917d418d74434ab0b445f5487a2489fd2f3",
       "kind": "page"
     },
     {
       "path": "src/content/docs/guides/escape-combat.md",
-      "sha256": "b3195a9bcc27ce303c935747ff42c674e29adc91dff7cb251f964c71fdc57877",
+      "sha256": "4d2c5e845319e1e73d466c91e9e3dc6b2d22c3d2b44dfbe321f0489fb8fb2143",
       "kind": "page"
     },
     {
       "path": "src/content/docs/guides/food-and-mood.md",
-      "sha256": "b78457f6df2b6ab28fe05a4f7b8bdbf04e5dc094a9df75ca59dcd0c586baad6c",
+      "sha256": "f46eb9b5e1333d3fabf65f66da753487c6fefc2f8e1f5f9e89addb0c24861f4b",
       "kind": "page"
     },
     {
       "path": "src/content/docs/guides/recruitment.md",
-      "sha256": "5ac32ab2a4fef9e1baec58947a8a1b3bb790833b2b94f23c65741d422d5da7af",
+      "sha256": "9c615028ee24c03c671025c8fab44c1890bd02d307d6224b7f8e82eee98b152a",
       "kind": "page"
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "path": "src/content/docs/reference/release-date.md",
-      "sha256": "27928112589b96b789e2c163e533db3278eaf4ce3492ecdc43e43319c327c432",
+      "sha256": "db513376f352d133a82f9b59a1ab3a43160653ecb4d892f3feff87cf35c3a1c3",
       "kind": "page"
     }
   ],
@@ -87,7 +87,7 @@
       "id": "hero",
       "target": "hero/main.jpg",
       "source": "site-input/assets/hero.jpg",
-      "sha256": "9af82957f3583e8a0ec34fc9ee147635de58c7a7f52ebb526d5c6821c5f3738f",
+      "sha256": "cc708931c9e766e3ba6ae15f02d8fbe0b73894d7da0e7d9048dce62405578b21",
       "usageStatus": "approved",
       "sourceType": "store"
     },

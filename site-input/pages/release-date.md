@@ -41,6 +41,6 @@ For gameplay-specific checks after launch, see these pages (revisit once EA is l
 
 ## Related guides
 
-- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
-- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
-- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat][Dungeon Settlers Escape Combat](/escape-combat/)

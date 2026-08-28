@@ -38,8 +38,8 @@ Clay is a common early-game bottleneck in the pre‑Early‑Access demo: communi
 
 ## Floor progression and practical tradeoffs
 - Deeper floors = rarer resources but greater threats (official description + player reports).  
-- Community/demo guidance centers on a tradeoff: push deeper when early floors are exhausted or clay is insufficient, but balance that against party strength, healing/supplies and extraction risk. For discussion of depletion and how far to push before returning, see dungeon floor management [Dungeon Settlers Dungeon Floor Management][Dungeon Settlers Dungeon Floor Management](/dungeon-floor-management/).  
-- Remember the expedition party cap is four, so roster and rotation matter when you plan longer/riskiest runs [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).
+- Community/demo guidance centers on a tradeoff: push deeper when early floors are exhausted or clay is insufficient, but balance that against party strength, healing/supplies and extraction risk. For discussion of depletion and how far to push before returning, see dungeon floor management [Dungeon Settlers Dungeon Floor Management][Dungeon Settlers Dungeon Floor Management][Dungeon Settlers Dungeon Floor Management](/dungeon-floor-management/).  
+- Remember the expedition party cap is four, so roster and rotation matter when you plan longer/riskiest runs [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).
 
 ## Demo → Early Access boundary
 - The demo was removed on 2026‑08‑27 because it no longer matched the upcoming Early Access build. Early Access launches 2026‑09‑04 (08:00 UTC) and will include the complete core loop and the first two dungeon regions.  
@@ -49,6 +49,6 @@ If you want, I can save this as a short checklist of actions to reduce clay bott
 
 ## Related guides
 
-- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
-- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
-- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat][Dungeon Settlers Escape Combat](/escape-combat/)

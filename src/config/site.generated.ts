@@ -24,7 +24,7 @@ export const siteConfig: GameConfig = {
 	accentColor: "#d79b16",
 	accentForeground: "#111111",
 	heroImage: "hero/main.jpg",
-	heroAlt: "Dungeon Settlers official Steam artwork",
+	heroAlt: "Dungeon Settlers high-resolution official Steam gameplay artwork",
 	heroPosition: "center",
 	disclaimer: "Unofficial fan guide.",
 	portal: {

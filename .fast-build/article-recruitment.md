@@ -25,6 +25,6 @@ Related reading: /food-and-mood/, /escape-combat/, /dungeon-floor-management/.
 
 ## Related guides
 
-- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
-- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)
-- [Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce][Dungeon Settlers Clay](/clay/)
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat][Dungeon Settlers Escape Combat](/escape-combat/)
+- [Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce][Dungeon Settlers Clay][Dungeon Settlers Clay](/clay/)

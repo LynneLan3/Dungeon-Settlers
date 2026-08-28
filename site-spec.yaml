@@ -196,7 +196,7 @@ assets:
   - id: hero
     source: site-input/assets/hero.jpg
     target: hero/main.jpg
-    alt: "Dungeon Settlers official Steam artwork"
+    alt: "Dungeon Settlers high-resolution official Steam gameplay artwork"
     sourceType: store
     usageStatus: approved
   - id: shot-1
