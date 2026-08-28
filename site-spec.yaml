@@ -6,9 +6,9 @@ site:
   id: "dungeon-settlers"
   mode: standalone
   locale: en
-  siteUrl: "https://dungeon-settlers-game.vercel.app"
+  siteUrl: "https://dungeon-settlers-eight.vercel.app"
   hubPath: /
-  title: "Dungeon Settlers Guide & Wiki"
+  title: "Dungeon Settlers"
   shortName: "Dungeon Settlers"
   description: "Dungeon Settlers guides built around verified player questions."
   disclaimer: "Unofficial fan guide."
@@ -16,14 +16,14 @@ site:
 deployment:
   provider: vercel
   projectName: "dungeon-settlers"
-  projectId: ""
-  orgId: ""
-  productionUrl: ""
-  productionBranch: ""
+  projectId: "prj_hg2lk4Mzw9BpuzyCDGF2qhnSPuJT"
+  orgId: "team_yAOizMTSVuT0RJATgFdAlQuG"
+  productionUrl: "https://dungeon-settlers-eight.vercel.app"
+  productionBranch: "main"
 
 game:
   name: "Dungeon Settlers"
-  hubTitle: "Dungeon Settlers Guide & Wiki"
+  hubTitle: "Dungeon Settlers"
   tagline: "Fast answers for the questions players need before they commit time or resources."
   releaseStatus: pre-release
   releaseDate: "2026-09-04"
@@ -227,4 +227,4 @@ assets:
 social:
   defaultImage:
     asset: hero/main.jpg
-    alt: "Dungeon Settlers guides and wiki"
+    alt: "Dungeon Settlers"

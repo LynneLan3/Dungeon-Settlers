@@ -8,13 +8,13 @@ import type { GameConfig } from './game-types';
 export const siteConfig: GameConfig = {
 	name: "Dungeon Settlers",
 	shortName: "Dungeon Settlers",
-	title: "Dungeon Settlers Guide & Wiki",
+	title: "Dungeon Settlers",
 	description: "Dungeon Settlers guides built around verified player questions.",
 	tagline: "Fast answers for the questions players need before they commit time or resources.",
-	siteUrl: "https://dungeon-settlers-game.vercel.app",
+	siteUrl: "https://dungeon-settlers-eight.vercel.app",
 	siteMode: "standalone",
 	hubPath: "/",
-	hubTitle: "Dungeon Settlers Guide & Wiki",
+	hubTitle: "Dungeon Settlers",
 	locale: "en",
 	releaseStatus: "pre-release",
 	releaseDate: "2026-09-04",
@@ -256,7 +256,7 @@ export const siteConfig: GameConfig = {
 	social: {
 		defaultImage: {
 			asset: "hero/main.jpg",
-			alt: "Dungeon Settlers guides and wiki",
+			alt: "Dungeon Settlers",
 		},
 	},
 };

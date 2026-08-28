@@ -2,13 +2,18 @@
   "schemaVersion": 1,
   "templateVersion": "2.0.0",
   "generatorVersion": "1.0.0",
-  "specHash": "f17ce14efd742db59fd17001065b25513025ea5c83183948e064cbbd2ba751b4",
+  "specHash": "62f5a7d01c03848b5a7df33c190403a39fc6a39d7e4abd96525c6eb7c09bdfce",
   "siteId": "dungeon-settlers",
   "createdFromSpec": "site-spec.yaml",
   "managedFiles": [
     {
       "path": "public/3228435b-6537-4ae1-b2a9-f1e58f3200a8.txt",
       "sha256": "469520021b9bdaba486935525a05ec9b799cb2dbe271b3fa55a04ceff45e6ee9",
+      "kind": "other"
+    },
+    {
+      "path": "public/f3f0153b-9d4c-4fcb-9b95-ed50808f1d34.txt",
+      "sha256": "fa65a6ee5c264a805f2189516c748e53b1300c83d257f1356189e2f7f293bea2",
       "kind": "other"
     },
     {
@@ -38,12 +43,12 @@
     },
     {
       "path": "src/config/indexnow-key.json",
-      "sha256": "8b38d5aecbc991c4532aae9cb9f52e4ab156dd022a1bff7898e2db6a2caf3e24",
+      "sha256": "ad200e0cdc7bbef65ba49c585a383e5633998064cfbce17ae60073432c3a1471",
       "kind": "config"
     },
     {
       "path": "src/config/site.generated.ts",
-      "sha256": "32445c3b62355dcc835a74759655e6c8eb80a61fac028cb3d9977906a1899292",
+      "sha256": "3acc39162b51b12d93856e5bc0e4361f100839275d6b1bd3cd2458c43daa6fed",
       "kind": "config"
     },
     {
@@ -73,7 +78,7 @@
     },
     {
       "path": "src/content/docs/index.mdx",
-      "sha256": "da4d207c9415398f228440e92ae1c5d9bf503a6428d1fc0eb8bd799cc017038e",
+      "sha256": "dd64381148aaa177f4fd96880768c025533c5232ac958dcb4f022274d1b580a2",
       "kind": "hub"
     },
     {
