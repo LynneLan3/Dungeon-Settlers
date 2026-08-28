@@ -11,7 +11,7 @@ export const siteConfig: GameConfig = {
 	title: "Dungeon Settlers",
 	description: "Dungeon Settlers guides built around verified player questions.",
 	tagline: "Fast answers for the questions players need before they commit time or resources.",
-	siteUrl: "https://dungeon-settlers-eight.vercel.app",
+	siteUrl: "https://dungeon-settlers-game.vercel.app",
 	siteMode: "standalone",
 	hubPath: "/",
 	hubTitle: "Dungeon Settlers",

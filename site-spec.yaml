@@ -6,7 +6,7 @@ site:
   id: "dungeon-settlers"
   mode: standalone
   locale: en
-  siteUrl: "https://dungeon-settlers-eight.vercel.app"
+  siteUrl: "https://dungeon-settlers-game.vercel.app"
   hubPath: /
   title: "Dungeon Settlers"
   shortName: "Dungeon Settlers"
@@ -18,7 +18,7 @@ deployment:
   projectName: "dungeon-settlers"
   projectId: "prj_hg2lk4Mzw9BpuzyCDGF2qhnSPuJT"
   orgId: "team_yAOizMTSVuT0RJATgFdAlQuG"
-  productionUrl: "https://dungeon-settlers-eight.vercel.app"
+  productionUrl: "https://dungeon-settlers-game.vercel.app"
   productionBranch: "main"
 
 game:
