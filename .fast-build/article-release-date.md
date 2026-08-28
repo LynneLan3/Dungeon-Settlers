@@ -30,3 +30,9 @@ Dungeon Settlers enters Steam Early Access on September 4, 2026 and will go live
 - Practical gameplay changes that affect planning: food/mood and starvation fixes, recruitment/roster behavior, extraction/escape rules, and dungeon floor/resource depletion.
 
 For gameplay-specific checks after launch, see these pages (revisit once EA is live): /food-and-mood/, /recruitment/, /escape-combat/, /clay/, /dungeon-floor-management/.
+
+## Related guides
+
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)

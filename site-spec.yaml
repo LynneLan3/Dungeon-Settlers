@@ -65,7 +65,7 @@ pages:
     role: core
     intents:
       - food-and-mood
-    quickAnswer: "Dungeon Settlers is fragile early on: community/demo reports show starvation commonly causes losses. The practical takeaways from pre‑EA evidence are simple — set up a reliable baseline food loop (community advice..."
+    quickAnswer: "Dungeon Settlers is fragile early on — community/demo reports show starvation commonly causes losses."
     coverAssetId: shot-1
     changeSummary: "FAST_BUILD initial page."
   - id: recruitment
@@ -80,7 +80,7 @@ pages:
     role: core
     intents:
       - recruitment
-    quickAnswer: "Short answer: the game limits an expedition to four active members, but community and pre‑EA evidence show recruiting more than four is often worthwhile — extra settlers can keep work going at base, provide roster..."
+    quickAnswer: "Short answer — the game limits an expedition to four active members, but community and pre‑EA evidence show recruiting more than four is often worthwhile — extra settlers can…"
     coverAssetId: shot-2
     changeSummary: "FAST_BUILD initial page."
   - id: escape-combat
@@ -95,7 +95,7 @@ pages:
     role: core
     intents:
       - escape-combat
-    quickAnswer: "If you’re mid-dungeon and the exit portal won’t work, that’s expected behavior in current community/demo reports: the floor portal cannot be used while the party is in combat. Community threads also mention..."
+    quickAnswer: "If you’re mid-dungeon and the exit portal won’t work, that’s expected behavior in current community/demo reports — the floor portal cannot be used while the party is in combat."
     coverAssetId: shot-3
     changeSummary: "FAST_BUILD initial page."
   - id: clay
@@ -110,7 +110,7 @@ pages:
     role: core
     intents:
       - clay
-    quickAnswer: "Clay is a common early-game bottleneck in the pre‑Early‑Access demo: community and developer notes show clay can spawn on early floors but often requires reaching later floors or relying on demo traders. Expect..."
+    quickAnswer: "Clay is a common early-game bottleneck in the pre‑Early‑Access demo — community and developer notes show clay can spawn on early floors but often requires reaching later floors…"
     coverAssetId: shot-4
     changeSummary: "FAST_BUILD initial page."
   - id: dungeon-floor-management
@@ -125,7 +125,7 @@ pages:
     role: supporting
     intents:
       - dungeon-floor-management
-    quickAnswer: "Early dungeon floors in Dungeon Settlers can and will become depleted after you farm them repeatedly; the Steam page and community reports agree that rooms/floors are randomly composed and that deeper areas tend to..."
+    quickAnswer: "Early dungeon floors in Dungeon Settlers can and will become depleted after you farm them repeatedly; the Steam page and community reports agree that rooms/floors are randomly…"
     coverAssetId: shot-1
     changeSummary: "FAST_BUILD initial page."
   - id: release-date
@@ -140,9 +140,27 @@ pages:
     role: supporting
     intents:
       - release-date
-    quickAnswer: "Dungeon Settlers enters Steam Early Access on September 4, 2026 and will go live at 08:00 UTC. The launch build is listed for Windows and macOS and contains the complete core loop plus the first two dungeon regions...."
+    quickAnswer: "Dungeon Settlers enters Steam Early Access on September 4, 2026 and will go live at 08:00 UTC."
     coverAssetId: shot-2
     changeSummary: "FAST_BUILD initial page."
+
+routes:
+  - id: start-here
+    eyebrow: "Player Route"
+    title: "Start Here"
+    description: "The main problem-solving guides, in a practical reading order."
+    pages:
+      - food-and-mood
+      - recruitment
+      - escape-combat
+      - clay
+      - dungeon-floor-management
+  - id: reference
+    eyebrow: "Reference Route"
+    title: "Reference"
+    description: "Verified release and factual reference pages."
+    pages:
+      - release-date
 
 homepage:
   primaryCta:

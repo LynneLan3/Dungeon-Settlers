@@ -11,7 +11,7 @@ sidebar:
   order: 3
 intents:
   - escape-combat
-quickAnswer: "If you’re mid-dungeon and the exit portal won’t work, that’s expected behavior in current community/demo reports: the floor portal cannot be used while the party is in combat. Community threads also mention..."
+quickAnswer: "If you’re mid-dungeon and the exit portal won’t work, that’s expected behavior in current community/demo reports — the floor portal cannot be used while the party is in combat."
 cover: ../../../assets/evidence/shot-3.jpg
 changeSummary: FAST_BUILD initial page.
 ---
@@ -44,4 +44,10 @@ If you’re mid-dungeon and the exit portal won’t work, that’s expected beha
 - Any exceptions that let the portal work during combat (if added or changed in EA).
 - Balance and availability changes introduced when Region 2 and the full EA build are playable.
 
-Related reading: plan food and camping (see /food-and-mood/) and keep extra settlers for insurance (/recruitment/).
+Related reading: plan food and camping (see /food-and-mood/) and keep extra settlers for insurance [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).
+
+## Related guides
+
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce][Dungeon Settlers Clay](/clay/)

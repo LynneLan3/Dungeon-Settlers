@@ -11,7 +11,7 @@ sidebar:
   order: 2
 intents:
   - recruitment
-quickAnswer: "Short answer: the game limits an expedition to four active members, but community and pre‑EA evidence show recruiting more than four is often worthwhile — extra settlers can keep work going at base, provide roster..."
+quickAnswer: "Short answer — the game limits an expedition to four active members, but community and pre‑EA evidence show recruiting more than four is often worthwhile — extra settlers can…"
 cover: ../../../assets/evidence/shot-2.jpg
 changeSummary: FAST_BUILD initial page.
 ---
@@ -45,3 +45,9 @@ Short answer: the game limits an expedition to four active members, but communit
 - Uncertain / subject to change: exact roster management mechanics, recruitment/maintenance costs and any EA rebalancing; the demo was removed because it did not match the upcoming Early Access build, so revalidate specific tactics after launch.
 
 Related reading: /food-and-mood/, /escape-combat/, /dungeon-floor-management/.
+
+## Related guides
+
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)
+- [Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce][Dungeon Settlers Clay](/clay/)

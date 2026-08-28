@@ -21,4 +21,10 @@ If you’re mid-dungeon and the exit portal won’t work, that’s expected beha
 - Any exceptions that let the portal work during combat (if added or changed in EA).
 - Balance and availability changes introduced when Region 2 and the full EA build are playable.
 
-Related reading: plan food and camping (see /food-and-mood/) and keep extra settlers for insurance (/recruitment/).
+Related reading: plan food and camping (see /food-and-mood/) and keep extra settlers for insurance [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).
+
+## Related guides
+
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce][Dungeon Settlers Clay](/clay/)

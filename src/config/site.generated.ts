@@ -191,6 +191,68 @@ export const siteConfig: GameConfig = {
 			],
 		},
 	],
+	routes: [
+		{
+			id: "start-here",
+			eyebrow: "Player Route",
+			title: "Start Here",
+			description: "The main problem-solving guides, in a practical reading order.",
+			href: "/routes/start-here/",
+			pages: [
+				{
+					pageId: "food-and-mood",
+					href: "/food-and-mood/",
+					title: "Dungeon Settlers Food & Mood — Stop Starvation Early",
+					description: "How to stabilize food, avoid starvation, and understand mood/diet tradeoffs using current pre-EA evidence.",
+					image: "evidence/shot-1.jpg",
+				},
+				{
+					pageId: "recruitment",
+					href: "/recruitment/",
+					title: "Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?",
+					description: "Explain the four-member dungeon limit and the practical reasons to keep extra recruits.",
+					image: "evidence/shot-2.jpg",
+				},
+				{
+					pageId: "escape-combat",
+					href: "/escape-combat/",
+					title: "Dungeon Settlers Escape Combat — Portal & Extraction Rules",
+					description: "Explain why the portal may fail during combat and what current evidence says about emergency extraction.",
+					image: "evidence/shot-3.jpg",
+				},
+				{
+					pageId: "clay",
+					href: "/clay/",
+					title: "Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce",
+					description: "Explain current clay sources, floor progression, trader caveats, and the demo-to-EA version boundary.",
+					image: "evidence/shot-4.jpg",
+				},
+				{
+					pageId: "dungeon-floor-management",
+					href: "/dungeon-floor-management/",
+					title: "Dungeon Settlers Dungeon Floor Management — Depletion & When to Push Deeper",
+					description: "Help players understand depleted early floors and balance deeper pushes against health and supplies.",
+					image: "evidence/shot-1.jpg",
+				},
+			],
+		},
+		{
+			id: "reference",
+			eyebrow: "Reference Route",
+			title: "Reference",
+			description: "Verified release and factual reference pages.",
+			href: "/routes/reference/",
+			pages: [
+				{
+					pageId: "release-date",
+					href: "/release-date/",
+					title: "Dungeon Settlers Early Access Release Date & Launch Time",
+					description: "Official release date, 08:00 UTC launch time, platforms, Early Access scope and demo boundary.",
+					image: "evidence/shot-2.jpg",
+				},
+			],
+		},
+	],
 	social: {
 		defaultImage: {
 			asset: "hero/main.jpg",

@@ -11,7 +11,7 @@ sidebar:
   order: 5
 intents:
   - dungeon-floor-management
-quickAnswer: "Early dungeon floors in Dungeon Settlers can and will become depleted after you farm them repeatedly; the Steam page and community reports agree that rooms/floors are randomly composed and that deeper areas tend to..."
+quickAnswer: "Early dungeon floors in Dungeon Settlers can and will become depleted after you farm them repeatedly; the Steam page and community reports agree that rooms/floors are randomly…"
 cover: ../../../assets/evidence/shot-1.jpg
 changeSummary: FAST_BUILD initial page.
 ---
@@ -41,17 +41,17 @@ Only push deeper when the expected value of rarer resources outweighs the increa
 ## Expedition prep (specific, actionable items)
 - Stock extra food and camping supplies if you expect to clear more floors in one outing — community evidence flags starvation as a common failure in the demo.  
 - Bring more healing consumables than a single fight would need; deeper floors have tougher fights.  
-- Rotate in fresh members from your settlement if current members are stressed/damaged — the dungeon party cap is four, but you can recruit extras to maintain roster depth (/recruitment/).  
-- If you rely on specific materials that are scarce on early floors (for example, clay was reported as a bottleneck on floor 1 in community/demo threads), plan to push to different floors or use trader options — demo trader behavior may not match Early Access (/clay/).
+- Rotate in fresh members from your settlement if current members are stressed/damaged — the dungeon party cap is four, but you can recruit extras to maintain roster depth [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).  
+- If you rely on specific materials that are scarce on early floors (for example, clay was reported as a bottleneck on floor 1 in community/demo threads), plan to push to different floors or use trader options — demo trader behavior may not match Early Access [Dungeon Settlers Clay][Dungeon Settlers Clay](/clay/).
 
 ## Tactical extraction & retreat
 - Community players report the floor portal cannot be used while the party is still in combat. You must clear combat before using the portal to return.  
-- Players have mentioned teleport/escape items as emergency extraction options in community threads; treat those as community reports rather than confirmed craftable mechanics until Early Access tuning is confirmed (/escape-combat/).  
+- Players have mentioned teleport/escape items as emergency extraction options in community threads; treat those as community reports rather than confirmed craftable mechanics until Early Access tuning is confirmed [Dungeon Settlers Escape Combat][Dungeon Settlers Escape Combat](/escape-combat/).  
 - Always leave a clear route to the portal when possible and avoid getting boxed into extended fights if you lack emergency extraction.
 
 ## Rotation and settlement tradeoffs
-- Because the expedition party is capped at four, keep extra settlers at the base to continue research and act as replacements if a core member is lost or needs recovery (/recruitment/).  
-- If a specific resource becomes hard to find on early floors, plan settlement production and research around that scarcity rather than repeatedly re-clearing a depleted floor — pushing deeper is an option but comes at higher risk and supply cost (/clay/).
+- Because the expedition party is capped at four, keep extra settlers at the base to continue research and act as replacements if a core member is lost or needs recovery [Dungeon Settlers Recruitment][Dungeon Settlers Recruitment](/recruitment/).  
+- If a specific resource becomes hard to find on early floors, plan settlement production and research around that scarcity rather than repeatedly re-clearing a depleted floor — pushing deeper is an option but comes at higher risk and supply cost [Dungeon Settlers Clay][Dungeon Settlers Clay](/clay/).
 
 ## What we know vs. what may change
 - The above guidance comes from the Steam store text and community/demo reports gathered before Early Access. The demo was removed on 2026-08-27 and the Early Access build (launching Sep 4, 2026) may change balance, trader availability, and exact depletion mechanics. Revalidate tactics after EA is live.
@@ -62,3 +62,9 @@ Only push deeper when the expected value of rarer resources outweighs the increa
 - Escape & combat extraction caveats: /escape-combat/  
 - Clay scarcity and where it appears: /clay/  
 - Release details and Early Access scope: /release-date/
+
+## Related guides
+
+- [Dungeon Settlers Food & Mood — Stop Starvation Early][Dungeon Settlers Food & Mood](/food-and-mood/)
+- [Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?][Dungeon Settlers Recruitment](/recruitment/)
+- [Dungeon Settlers Escape Combat — Portal & Extraction Rules][Dungeon Settlers Escape Combat](/escape-combat/)
