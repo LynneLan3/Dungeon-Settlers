@@ -1,0 +1,212 @@
+schemaVersion: 1
+templateVersion: "2.0.0"
+mode: generated-site
+
+site:
+  id: "dungeon-settlers"
+  mode: standalone
+  locale: en
+  siteUrl: "https://dungeon-settlers-game.vercel.app"
+  hubPath: /
+  title: "Dungeon Settlers Guide & Wiki"
+  shortName: "Dungeon Settlers"
+  description: "Dungeon Settlers guides built around verified player questions."
+  disclaimer: "Unofficial fan guide."
+
+deployment:
+  provider: vercel
+  projectName: "dungeon-settlers"
+  projectId: ""
+  orgId: ""
+  productionUrl: ""
+  productionBranch: ""
+
+game:
+  name: "Dungeon Settlers"
+  hubTitle: "Dungeon Settlers Guide & Wiki"
+  tagline: "Fast answers for the questions players need before they commit time or resources."
+  releaseStatus: pre-release
+  releaseDate: "2026-09-04"
+  developer: "CanOpener"
+  publisher: "CanOpener, WhisperGames"
+  platforms:
+    - PC
+
+theme:
+  accentColor: "#d79b16"
+  accentForeground: "#111111"
+  heroAssetId: hero
+  heroPosition: center
+
+categories:
+  - id: guides
+    label: "Guides"
+    description: "Task-focused guides."
+    icon: rocket
+    order: 1
+    imageAssetId: shot-1
+  - id: reference
+    label: "Reference"
+    description: "Verified factual reference."
+    icon: information
+    order: 2
+    imageAssetId: shot-2
+
+pages:
+  - id: food-and-mood
+    title: "Dungeon Settlers Food & Mood — Stop Starvation Early"
+    description: "How to stabilize food, avoid starvation, and understand mood/diet tradeoffs using current pre-EA evidence."
+    category: guides
+    slug: food-and-mood
+    source: site-input/pages/food-and-mood.md
+    status: verified
+    featured: true
+    sidebarOrder: 1
+    role: core
+    intents:
+      - food-and-mood
+    quickAnswer: "Dungeon Settlers is fragile early on: community/demo reports show starvation commonly causes losses. The practical takeaways from pre‑EA evidence are simple — set up a reliable baseline food loop (community advice..."
+    coverAssetId: shot-1
+    changeSummary: "FAST_BUILD initial page."
+  - id: recruitment
+    title: "Dungeon Settlers Recruitment — Is More Than 4 Settlers Worth It?"
+    description: "Explain the four-member dungeon limit and the practical reasons to keep extra recruits."
+    category: guides
+    slug: recruitment
+    source: site-input/pages/recruitment.md
+    status: verified
+    featured: true
+    sidebarOrder: 2
+    role: core
+    intents:
+      - recruitment
+    quickAnswer: "Short answer: the game limits an expedition to four active members, but community and pre‑EA evidence show recruiting more than four is often worthwhile — extra settlers can keep work going at base, provide roster..."
+    coverAssetId: shot-2
+    changeSummary: "FAST_BUILD initial page."
+  - id: escape-combat
+    title: "Dungeon Settlers Escape Combat — Portal & Extraction Rules"
+    description: "Explain why the portal may fail during combat and what current evidence says about emergency extraction."
+    category: guides
+    slug: escape-combat
+    source: site-input/pages/escape-combat.md
+    status: verified
+    featured: true
+    sidebarOrder: 3
+    role: core
+    intents:
+      - escape-combat
+    quickAnswer: "If you’re mid-dungeon and the exit portal won’t work, that’s expected behavior in current community/demo reports: the floor portal cannot be used while the party is in combat. Community threads also mention..."
+    coverAssetId: shot-3
+    changeSummary: "FAST_BUILD initial page."
+  - id: clay
+    title: "Dungeon Settlers Clay — Where to Find It & Why It Feels Scarce"
+    description: "Explain current clay sources, floor progression, trader caveats, and the demo-to-EA version boundary."
+    category: guides
+    slug: clay
+    source: site-input/pages/clay.md
+    status: verified
+    featured: true
+    sidebarOrder: 4
+    role: core
+    intents:
+      - clay
+    quickAnswer: "Clay is a common early-game bottleneck in the pre‑Early‑Access demo: community and developer notes show clay can spawn on early floors but often requires reaching later floors or relying on demo traders. Expect..."
+    coverAssetId: shot-4
+    changeSummary: "FAST_BUILD initial page."
+  - id: dungeon-floor-management
+    title: "Dungeon Settlers Dungeon Floor Management — Depletion & When to Push Deeper"
+    description: "Help players understand depleted early floors and balance deeper pushes against health and supplies."
+    category: guides
+    slug: dungeon-floor-management
+    source: site-input/pages/dungeon-floor-management.md
+    status: verified
+    featured: false
+    sidebarOrder: 5
+    role: supporting
+    intents:
+      - dungeon-floor-management
+    quickAnswer: "Early dungeon floors in Dungeon Settlers can and will become depleted after you farm them repeatedly; the Steam page and community reports agree that rooms/floors are randomly composed and that deeper areas tend to..."
+    coverAssetId: shot-1
+    changeSummary: "FAST_BUILD initial page."
+  - id: release-date
+    title: "Dungeon Settlers Early Access Release Date & Launch Time"
+    description: "Official release date, 08:00 UTC launch time, platforms, Early Access scope and demo boundary."
+    category: reference
+    slug: release-date
+    source: site-input/pages/release-date.md
+    status: verified
+    featured: false
+    sidebarOrder: 6
+    role: supporting
+    intents:
+      - release-date
+    quickAnswer: "Dungeon Settlers enters Steam Early Access on September 4, 2026 and will go live at 08:00 UTC. The launch build is listed for Windows and macOS and contains the complete core loop plus the first two dungeon regions...."
+    coverAssetId: shot-2
+    changeSummary: "FAST_BUILD initial page."
+
+homepage:
+  primaryCta:
+    label: "Start Here"
+    pageId: food-and-mood
+  secondaryCta:
+    label: "Browse All Guides"
+    anchor: browse-guides
+  startHere:
+    - pageId: food-and-mood
+      label: "Start Here"
+    - pageId: recruitment
+      label: "Guide"
+    - pageId: escape-combat
+      label: "Guide"
+    - pageId: clay
+      label: "Guide"
+  evidence:
+    title: "Dungeon Settlers Gameplay"
+    description: "Official Steam screenshots."
+    items:
+      - assetId: shot-1
+        caption: "Official gameplay screenshot 1"
+        pageId: food-and-mood
+      - assetId: shot-2
+        caption: "Official gameplay screenshot 2"
+        pageId: recruitment
+      - assetId: shot-3
+        caption: "Official gameplay screenshot 3"
+        pageId: escape-combat
+
+assets:
+  - id: hero
+    source: site-input/assets/hero.jpg
+    target: hero/main.jpg
+    alt: "Dungeon Settlers official Steam artwork"
+    sourceType: store
+    usageStatus: approved
+  - id: shot-1
+    source: site-input/assets/shot-1.jpg
+    target: evidence/shot-1.jpg
+    alt: "Dungeon Settlers gameplay screenshot 1"
+    sourceType: store
+    usageStatus: approved
+  - id: shot-2
+    source: site-input/assets/shot-2.jpg
+    target: evidence/shot-2.jpg
+    alt: "Dungeon Settlers gameplay screenshot 2"
+    sourceType: store
+    usageStatus: approved
+  - id: shot-3
+    source: site-input/assets/shot-3.jpg
+    target: evidence/shot-3.jpg
+    alt: "Dungeon Settlers gameplay screenshot 3"
+    sourceType: store
+    usageStatus: approved
+  - id: shot-4
+    source: site-input/assets/shot-4.jpg
+    target: evidence/shot-4.jpg
+    alt: "Dungeon Settlers gameplay screenshot 4"
+    sourceType: store
+    usageStatus: approved
+
+social:
+  defaultImage:
+    asset: hero/main.jpg
+    alt: "Dungeon Settlers guides and wiki"

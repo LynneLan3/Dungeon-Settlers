@@ -1,0 +1,17 @@
+{
+  "taskId": "site-build-2798330-20260828-001",
+  "decisionId": "manual-build-2798330-20260828-001",
+  "game": "Dungeon Settlers",
+  "siteId": "dungeon-settlers",
+  "startedAt": "2026-08-28T09:52:24.848Z",
+  "completed": [
+    "research",
+    "assets",
+    "writer",
+    "validate"
+  ],
+  "publicDomain": "dungeon-settlers-game.vercel.app",
+  "mode": "preview",
+  "assetCount": 5,
+  "writerPages": 6
+}

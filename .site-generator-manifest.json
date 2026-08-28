@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": "2.0.0",
+  "generatorVersion": "1.0.0",
+  "specHash": "e5c30140e520cabea38ebedb0f676fe98cbbc8a1cfbd5a1880447a1724710e79",
+  "siteId": "dungeon-settlers",
+  "createdFromSpec": "site-spec.yaml",
+  "managedFiles": [
+    {
+      "path": "public/3228435b-6537-4ae1-b2a9-f1e58f3200a8.txt",
+      "sha256": "469520021b9bdaba486935525a05ec9b799cb2dbe271b3fa55a04ceff45e6ee9",
+      "kind": "other"
+    },
+    {
+      "path": "src/assets/evidence/shot-1.jpg",
+      "sha256": "cc708931c9e766e3ba6ae15f02d8fbe0b73894d7da0e7d9048dce62405578b21",
+      "kind": "asset"
+    },
+    {
+      "path": "src/assets/evidence/shot-2.jpg",
+      "sha256": "f9a36205fcab8fc29fc290ec558944ce21cfae8736219ddb3d29c951bddb54a4",
+      "kind": "asset"
+    },
+    {
+      "path": "src/assets/evidence/shot-3.jpg",
+      "sha256": "c0480b6fa6d0e26ae0456b9c60c72a349ee8c6d6f8ccb549e35c9abc42596366",
+      "kind": "asset"
+    },
+    {
+      "path": "src/assets/evidence/shot-4.jpg",
+      "sha256": "1a7ad019f4dba0b95061d6c1ce1850d73fffc404e5c885bc9afc416e1b97ddc4",
+      "kind": "asset"
+    },
+    {
+      "path": "src/assets/hero/main.jpg",
+      "sha256": "c2c5e26bfeaa8caa8e12f4d82cd9a048db1b88a2a1d03f43ec101ce5fce5f1a0",
+      "kind": "asset"
+    },
+    {
+      "path": "src/config/indexnow-key.json",
+      "sha256": "8b38d5aecbc991c4532aae9cb9f52e4ab156dd022a1bff7898e2db6a2caf3e24",
+      "kind": "config"
+    },
+    {
+      "path": "src/config/site.generated.ts",
+      "sha256": "1d4af44187000a6790af2cd7522ee600b0506e98885da2283a5e0aae4bcb7ed8",
+      "kind": "config"
+    },
+    {
+      "path": "src/content/docs/guides/clay.md",
+      "sha256": "63a6536fb08db8dd67fb374866a8bd291f045a06bb0c4ab09fba23d1dbcae298",
+      "kind": "page"
+    },
+    {
+      "path": "src/content/docs/guides/dungeon-floor-management.md",
+      "sha256": "6f3ed3166165e0004952343356caedf826b9dbaf2b5067776eebf68fc12c83cf",
+      "kind": "page"
+    },
+    {
+      "path": "src/content/docs/guides/escape-combat.md",
+      "sha256": "a12d6fcc802b9a4ab60ca4cf2b3d0dc908614022f79e4fe37972d7a444e54090",
+      "kind": "page"
+    },
+    {
+      "path": "src/content/docs/guides/food-and-mood.md",
+      "sha256": "c95ac4868152fbad3c02183ff33e854d69d32e03f66121b4b348ca5fef081138",
+      "kind": "page"
+    },
+    {
+      "path": "src/content/docs/guides/recruitment.md",
+      "sha256": "c55f6a84b3da10b8eba2d35920648c59973a9f9049fb16e208e37b2637773736",
+      "kind": "page"
+    },
+    {
+      "path": "src/content/docs/index.mdx",
+      "sha256": "da4d207c9415398f228440e92ae1c5d9bf503a6428d1fc0eb8bd799cc017038e",
+      "kind": "hub"
+    },
+    {
+      "path": "src/content/docs/reference/release-date.md",
+      "sha256": "bb2bd4323349683d33df099b4b3289245dde60155a04717aca0d00c6f19ec0d4",
+      "kind": "page"
+    }
+  ],
+  "managedAssets": [
+    {
+      "id": "hero",
+      "target": "hero/main.jpg",
+      "source": "site-input/assets/hero.jpg",
+      "sha256": "c2c5e26bfeaa8caa8e12f4d82cd9a048db1b88a2a1d03f43ec101ce5fce5f1a0",
+      "usageStatus": "approved",
+      "sourceType": "store"
+    },
+    {
+      "id": "shot-1",
+      "target": "evidence/shot-1.jpg",
+      "source": "site-input/assets/shot-1.jpg",
+      "sha256": "cc708931c9e766e3ba6ae15f02d8fbe0b73894d7da0e7d9048dce62405578b21",
+      "usageStatus": "approved",
+      "sourceType": "store"
+    },
+    {
+      "id": "shot-2",
+      "target": "evidence/shot-2.jpg",
+      "source": "site-input/assets/shot-2.jpg",
+      "sha256": "f9a36205fcab8fc29fc290ec558944ce21cfae8736219ddb3d29c951bddb54a4",
+      "usageStatus": "approved",
+      "sourceType": "store"
+    },
+    {
+      "id": "shot-3",
+      "target": "evidence/shot-3.jpg",
+      "source": "site-input/assets/shot-3.jpg",
+      "sha256": "c0480b6fa6d0e26ae0456b9c60c72a349ee8c6d6f8ccb549e35c9abc42596366",
+      "usageStatus": "approved",
+      "sourceType": "store"
+    },
+    {
+      "id": "shot-4",
+      "target": "evidence/shot-4.jpg",
+      "source": "site-input/assets/shot-4.jpg",
+      "sha256": "1a7ad019f4dba0b95061d6c1ce1850d73fffc404e5c885bc9afc416e1b97ddc4",
+      "usageStatus": "approved",
+      "sourceType": "store"
+    }
+  ]
+}
