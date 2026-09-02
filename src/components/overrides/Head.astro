@@ -1,6 +1,7 @@
 ---
 import Default from '@astrojs/starlight/components/Head.astro';
 import Analytics from '../Analytics.astro';
+import VercelAnalytics from '@vercel/analytics/astro';
 import SocialMeta from '../SocialMeta.astro';
 import { isExperienceGuide } from '../../lib/experience-guide';
 import '../../styles/experience.css';
@@ -53,3 +54,4 @@ const isExperience =
 }
 <SocialMeta />
 <Analytics />
+<VercelAnalytics />
